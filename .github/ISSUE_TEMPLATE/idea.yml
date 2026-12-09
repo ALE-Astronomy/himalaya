@@ -1,0 +1,14 @@
+name: "💡 Idea or feedback"
+description: Suggest a change to the format or the stages, or tell us how you use Himalaya.
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or feedback
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it make possible?

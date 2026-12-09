@@ -21,7 +21,8 @@
   <a href="#seeds">Seeds</a> ·
   <a href="#camps">Camps</a> ·
   <a href="#as-an-rl-environment">As an RL environment</a> ·
-  <a href="FORMAT.md">Spec</a>
+  <a href="FORMAT.md">Spec</a> ·
+  <a href="#community">Community</a>
 </p>
 
 ---
@@ -184,4 +185,15 @@ tests/          python3 -m unittest discover tests
 
 ## License
 
-[MIT](LICENSE). Contributions and new seeds are welcome: open an issue or a pull request.
+[MIT](LICENSE).
+
+## Community
+
+This repository is where Himalaya is released and where we collect ideas from the community. Development happens
+elsewhere; each release is exported here.
+
+- 🧭 **Know a problem with room to climb?** [Propose a seed](../../issues/new?template=seed.yml).
+- 🐞 **Found something wrong?** [Report it](../../issues/new?template=bug.yml).
+- 💬 **Questions, or an ascent to show?** [Discussions](../../discussions).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how pull requests are handled.

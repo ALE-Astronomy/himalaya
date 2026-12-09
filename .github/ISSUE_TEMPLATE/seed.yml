@@ -1,0 +1,55 @@
+name: "🧭 Propose a seed"
+description: A problem where a program can keep getting better. We may turn it into a Himalaya seed and a task.
+title: "[seed] "
+labels: ["seed proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for scouting! A good seed is a problem with **room to climb**: a program can always score a little higher, and a verifier can say honestly whether it did.
+        Fill what you can; the four core fields mirror the seven required keys of [FORMAT.md](https://github.com/ALE-Astronomy/himalaya/blob/main/FORMAT.md).
+        Please share only what you are free to make public: no private data, credentials or unpublished results.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: "Packing unequal circles in a square"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "problem: what must a program do?"
+      description: Inputs, outputs, and what is delivered.
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: "verify: how is a result checked, and where does the truth come from?"
+    validations:
+      required: true
+  - type: textarea
+    id: reward
+    attributes:
+      label: "reward: how does a checked result become a number?"
+      description: Higher or lower is better? What scores 0?
+    validations:
+      required: true
+  - type: textarea
+    id: room
+    attributes:
+      label: "room: why is there a hill to climb?"
+      description: Best known results, how far a simple method is from them, why the problem stays open.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data and links (optional)
+      description: Public datasets, papers, past competitions, licences.
+  - type: input
+    id: contact
+    attributes:
+      label: May we credit you if it becomes a task? (optional)
+      placeholder: "Name / affiliation as you would like it shown, or leave empty"

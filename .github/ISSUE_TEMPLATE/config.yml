@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions and show-and-tell
+    url: https://github.com/ALE-Astronomy/himalaya/discussions
+    about: Ask how to write a seed, share an ascent you climbed, or discuss RSI environments.
+  - name: 🌌 ALE Astronomy
+    url: https://ale-astronomy.org/himalaya/
+    about: The project page.
