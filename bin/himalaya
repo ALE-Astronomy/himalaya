@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""himalaya: the stages of a hill-climbing RSI problem, defined (STAGES.md, FORMAT.md). Nothing here runs an author,
+a climb or a grader.
+
+  himalaya stages                                   the three stages in one screen
+  himalaya seeds template|check|render|list PATH    scout: the seed format's tool (himalaya.py)
+  himalaya camps template base|climb                base camp and camps: an empty camp.json
+  himalaya camps check|show ASCENT                  check an ascent folder, or show its camps (camps.py)
+  himalaya camps new-climb ASCENT [--from CAMP] [--supplies TEXT]
+                                                    record the next climb: camp-<k>/ with camp.json and submission/
+"""
+import os, subprocess, sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+
+STAGES = """scout       find hill-climbing problems; each is written down as a seed           FORMAT.md, himalaya.py
+base camp   an author turns a seed into a Harbor task and N solutions (best effort) STAGES.md, camps.py
+climb       from a camp, with supplies (whatever the climb agent is given),         STAGES.md, camps.py
+            each climb leaves the next camp: camp 1, camp 2, ...
+              alpine: no supplies        expedition: some or all of what lies below
+Grading, N, the authors, the climber and the machines are the builder's choice, not part of the definition."""
+
+
+def main(a):
+    if not a or a[0] in ("-h", "--help"):
+        print(__doc__); return 0
+    if a[0] == "stages":
+        print(STAGES); return 0
+    tool = {"seeds": "himalaya.py", "camps": "camps.py"}.get(a[0])
+    if not tool:
+        print(__doc__); return 2
+    return subprocess.run([sys.executable, os.path.join(REPO, tool), *a[1:]]).returncode
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

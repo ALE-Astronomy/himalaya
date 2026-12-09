@@ -1,0 +1,12 @@
+{
+  "himalaya_camp": "1",
+  "kind": "base",
+  "seed": {"id": "circle-packing", "path": "../../circle-packing"},
+  "task": "task",
+  "solutions": [
+    {"name": "greedy", "path": "solutions/greedy", "note": "largest first"},
+    {"name": "annealing", "path": "solutions/annealing", "note": "anneals the greedy layout", "reward": 0.41}
+  ],
+  "author": "made up for illustration",
+  "notes": "A builder that grades its solutions keeps the reward as a free key, as on 'annealing'."
+}

@@ -1,0 +1,8 @@
+# Made up for illustration: the shape of a Harbor task, not a working one.
+version = "1.0"
+
+[agent]
+timeout_sec = 3600
+
+[verifier]
+timeout_sec = 600

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-label="The three stages: scout writes a seed; base camp builds a Harbor task and N solutions; each climb starts from a camp and leaves the next camp">
+  <style>
+    .t{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+    .h{font-size:18px;font-weight:700;fill:#1d1f3d}
+    .s{font-size:13px;fill:#4a4e78}
+    .f{font-size:12px;fill:#7a5a2e;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  </style>
+  <rect x="0" y="0" width="1000" height="230" rx="18" fill="#f7f5ff"/>
+  <path d="M40 190 L960 190" stroke="#d9d4f2" stroke-width="2"/>
+  <g class="t">
+    <g transform="translate(40 30)">
+      <rect width="250" height="130" rx="14" fill="#ffffff" stroke="#c9c3ef"/>
+      <text x="20" y="34" class="h">1 · scout</text>
+      <text x="20" y="60" class="s">find a hill-climbing problem,</text>
+      <text x="20" y="78" class="s">write it down as a seed</text>
+      <text x="20" y="110" class="f">himalaya.json</text>
+    </g>
+    <path d="M300 95 L360 95" stroke="#9d93de" stroke-width="2.5" marker-end="url(#a)"/>
+    <g transform="translate(370 30)">
+      <rect width="260" height="130" rx="14" fill="#ffffff" stroke="#c9c3ef"/>
+      <text x="20" y="34" class="h">2 · base camp</text>
+      <text x="20" y="60" class="s">an author builds a Harbor task</text>
+      <text x="20" y="78" class="s">and N reference solutions</text>
+      <text x="20" y="110" class="f">base-camp/camp.json</text>
+    </g>
+    <path d="M640 95 L700 95" stroke="#9d93de" stroke-width="2.5" marker-end="url(#a)"/>
+    <g transform="translate(710 30)">
+      <rect width="250" height="130" rx="14" fill="#ffffff" stroke="#c9c3ef"/>
+      <text x="20" y="34" class="h">3 · climb  ×k</text>
+      <text x="20" y="60" class="s">start from a camp with supplies,</text>
+      <text x="20" y="78" class="s">leave the next camp</text>
+      <text x="20" y="110" class="f">camp-k/camp.json</text>
+    </g>
+    <text x="40" y="215" class="s">seed  →  task + solutions  →  camp 1  →  camp 2  →  …   (each camp is a better starting point than the last)</text>
+  </g>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9d93de"/></marker></defs>
+</svg>

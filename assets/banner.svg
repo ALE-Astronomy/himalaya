@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Himalaya: a mountain range at dawn with a route climbing from base camp through camps toward the summit">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#2a2f5a"/>
+      <stop offset="0.85" stop-color="#c9707a"/>
+      <stop offset="1" stop-color="#f3b27a"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b6f9c"/><stop offset="1" stop-color="#3d406b"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3d66"/><stop offset="1" stop-color="#1d1f3d"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#191b35"/><stop offset="1" stop-color="#0c0d1f"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe2b0" stop-opacity="0.95"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#sky)"/>
+  <g fill="#ffffff">
+    <circle cx="90" cy="48" r="1.4" opacity=".9"/><circle cx="210" cy="92" r="1" opacity=".7"/><circle cx="330" cy="36" r="1.2" opacity=".8"/>
+    <circle cx="455" cy="70" r="0.9" opacity=".6"/><circle cx="610" cy="30" r="1.5" opacity=".9"/><circle cx="760" cy="62" r="1" opacity=".7"/>
+    <circle cx="880" cy="28" r="1.2" opacity=".8"/><circle cx="1010" cy="80" r="0.9" opacity=".6"/><circle cx="1130" cy="44" r="1.3" opacity=".85"/>
+    <circle cx="150" cy="130" r="0.8" opacity=".5"/><circle cx="520" cy="118" r="0.8" opacity=".5"/><circle cx="1080" cy="140" r="0.8" opacity=".5"/>
+  </g>
+  <circle cx="930" cy="300" r="160" fill="url(#sun)"/>
+  <path d="M0 300 L120 230 L200 262 L330 170 L420 230 L520 190 L640 250 L760 150 L860 215 L980 175 L1090 235 L1200 200 L1200 420 L0 420 Z" fill="url(#far)" opacity=".75"/>
+  <path d="M0 340 L90 300 L190 320 L300 250 L380 290 L470 230 L560 120 L640 205 L720 180 L820 260 L930 230 L1040 290 L1120 265 L1200 300 L1200 420 L0 420 Z" fill="url(#mid)"/>
+  <path d="M560 120 L590 150 L575 148 L560 138 L545 152 L532 146 Z" fill="#e9ecff" opacity=".85"/>
+  <path d="M0 380 L140 350 L260 365 L380 330 L520 352 L660 318 L800 348 L940 325 L1080 356 L1200 340 L1200 420 L0 420 Z" fill="url(#near)"/>
+  <path d="M170 352 C 260 330, 300 300, 360 292 S 450 262, 480 238 S 530 170, 560 126" fill="none" stroke="#ffd59a" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round"/>
+  <g font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#ffe6bf">
+    <g transform="translate(170 352)"><path d="M-9 0 L0 -15 L9 0 Z" fill="#ffd59a"/><text x="-34" y="22">base camp</text></g>
+    <g transform="translate(360 292)"><path d="M-7 0 L0 -12 L7 0 Z" fill="#ffd59a"/><text x="-22" y="20">camp 1</text></g>
+    <g transform="translate(480 238)"><path d="M-7 0 L0 -12 L7 0 Z" fill="#ffd59a"/><text x="12" y="4">camp 2</text></g>
+    <g transform="translate(560 120)"><circle r="4" fill="#fff4dc"/></g>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#ffffff">
+    <text x="680" y="110" font-size="70" letter-spacing="6">HIMALAYA</text>
+  </g>
+  <g font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" fill="#e6e8ff">
+    <text x="684" y="146" font-size="19" letter-spacing="1">environments for recursive self-improvement</text>
+  </g>
+</svg>
